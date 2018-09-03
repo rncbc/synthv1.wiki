@@ -2,7 +2,7 @@
 
 **Specific informations for the use of synthv1 !** 
 
-_More general information can be found on the samplv1 manual [here](https://github.com/rncbc/samplv1/wiki/User-Manual).
+_More general information can be found on the samplv1 manual [here](https://github.com/rncbc/samplv1/wiki/User-Manual)._ (same modules except GEN) 
 
 Synthv1 is an old-school all-digital 4-oscillator subtractive polyphonic synthesizer with stereo fx.  
 It's available as a pure stand-alone JACK client with JACK-session, NSM (Non Session management) and both JACK MIDI and ALSA MIDI input support, and a LV2 instrument plug-in. 
